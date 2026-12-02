@@ -80,3 +80,62 @@ dd { margin: .25rem 0 0; font-weight: 600; }
 .course-table tbody tr:nth-child(even) { background: #f8fafd; }
 .course-table th[scope='row'] { white-space: nowrap; }
 .course-full { color: #9b2525; }
+
+.register-student { margin-bottom: 1rem; }
+
+.register-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 17rem;
+  align-items: start;
+  gap: 1rem;
+}
+
+.registered-panel { grid-column: 2; grid-row: 1; padding: 1rem; }
+.credit-total { margin: 0; font-weight: 650; }
+.registered-empty { margin: .75rem 0 0; color: #45566b; }
+
+.registration-message { margin: .75rem 0 0; padding: .55rem .65rem; border-radius: .35rem; }
+.registration-message.success { color: #155b35; background: #e6f4ea; }
+.registration-message.error { color: #8d2222; background: #fceaea; }
+
+.registered-list { list-style: none; margin: .65rem 0 0; padding: 0; }
+.registered-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  padding-block: .4rem;
+  border-top: 1px solid #d7e0ed;
+}
+
+.registered-list li span:not(.visually-hidden) { display: block; color: #45566b; font-size: .8rem; }
+.register-table { min-width: 36rem; font-size: .875rem; }
+.register-table th, .register-table td { padding: .2rem .65rem; }
+.register-table td:nth-child(5) { white-space: nowrap; }
+.seat-count { margin-right: .45rem; font-weight: 600; }
+
+.course-action {
+  padding: .26rem .6rem;
+  border: 1px solid transparent;
+  border-radius: .35rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+
+.drop-button { border-color: #d7e0ed; background: #fff; color: #9b2525; }
+.drop-button:hover { background: #fceaea; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 62rem) {
+  .register-layout { grid-template-columns: minmax(0, 1fr); }
+  .registered-panel { grid-column: 1; margin-bottom: 0; }
+}
