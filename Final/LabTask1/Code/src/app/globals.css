@@ -63,3 +63,20 @@ dd { margin: .25rem 0 0; font-weight: 600; }
 }
 
 .button:hover { background: #113d71; }
+
+.course-table-panel { overflow-x: auto; padding: 0; }
+
+.course-table {
+  width: 100%;
+  min-width: 43rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.course-table th,
+.course-table td { padding: .375rem .85rem; }
+.course-table thead { background: #eaf0f8; }
+.course-table tbody tr { border-top: 1px solid #d7e0ed; }
+.course-table tbody tr:nth-child(even) { background: #f8fafd; }
+.course-table th[scope='row'] { white-space: nowrap; }
+.course-full { color: #9b2525; }
